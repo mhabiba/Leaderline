@@ -9,7 +9,6 @@
       <span class="eyebrow">{{ $p.about.eyebrow }}</span>
       <h2>{{ $p.about.title }}</h2>
       <p class="lead-dark">{{ $p.about.lead }}</p>
-      <figure class="photo-card"><img src="{{ "images/photos/advisor-explaining.webp" | relURL }}" alt="{{ i18n "photo_advisor_alt" }}" width="1342" height="897" loading="lazy"></figure>
     </div>
     <div class="prose reveal" style="--d:100ms">
       {{ range $p.about.body }}<p>{{ . }}</p>{{ end }}
