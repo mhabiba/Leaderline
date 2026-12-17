@@ -1,0 +1,45 @@
+{{- $d := index .Site.Data .Site.Language.Lang -}}
+{{- $p := $d.profile -}}
+{{- $c := $p.contact -}}
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="{{ "/" | relLangURL }}">{{ partial "logo.html" . }}<span class="brand-text"><strong>{{ $p.brand.name }}</strong><small>{{ $p.brand.sub }}</small></span></a>
+      <p class="motto">{{ $p.brand.motto }}</p>
+      <p class="muted">{{ $p.brand.description }}</p>
+    </div>
+    <div>
+      <h3 class="footer-h">{{ i18n "services" }}</h3>
+      <ul class="footer-links">
+        {{- range $p.services.items }}<li><a href="{{ printf "services/%s/" .key | relLangURL }}">{{ .title }}</a></li>{{ end }}
+      </ul>
+    </div>
+    <div>
+      <h3 class="footer-h">{{ i18n "quick_links" }}</h3>
+      <ul class="footer-links">
+        <li><a href="{{ "about/" | relLangURL }}">{{ i18n "about" }}</a></li>
+        <li><a href="{{ "/" | relLangURL }}#how-we-work">{{ i18n "how_we_work" }}</a></li>
+        <li><a href="{{ "/" | relLangURL }}#clients">{{ i18n "clients" }}</a></li>
+        <li><a href="{{ "contact/" | relLangURL }}">{{ i18n "contact" }}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="footer-h">{{ i18n "contact" }}</h3>
+      <ul class="footer-contact">
+        <li>{{ partial "icon.html" "phone" }}<a href="tel:{{ $c.phone_link }}" dir="ltr">{{ $c.phone }}</a></li>
+        <li>{{ partial "icon.html" "mail" }}<a href="mailto:{{ $c.email }}">{{ $c.email }}</a></li>
+        <li>{{ partial "icon.html" "pin" }}<span>{{ $c.address }}<br>{{ $c.country }}</span></li>
+        <li>{{ partial "icon.html" "linkedin" }}<a href="{{ $c.linkedin }}" target="_blank" rel="noopener">LinkedIn · {{ $c.linkedin_label }}</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; {{ now.Year }} {{ $p.brand.full }}. {{ i18n "rights" }}.</p>
+    <ul>
+      <li><a href="{{ "pages/legal/" | relLangURL }}">{{ i18n "legal" }}</a></li>
+      <li><a href="{{ "pages/privacy_policy/" | relLangURL }}">{{ i18n "privacy" }}</a></li>
+      <li><a href="{{ "pages/terms_conditions/" | relLangURL }}">{{ i18n "terms" }}</a></li>
+      <li><a href="{{ "sitemap.xml" | relLangURL }}">{{ i18n "sitemap" }}</a></li>
+    </ul>
+  </div>
+</footer>

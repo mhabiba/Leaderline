@@ -1,0 +1,324 @@
+# Content source: Leaderline Company Profile (English), Ver.08, 2026
+brand:
+  name: "Leaderline"
+  sub: "Management Consultancy"
+  full: "Leaderline Management Consultancy"
+  motto: "We Believe in Excellence…"
+  location: "Riyadh, Kingdom of Saudi Arabia"
+  description: "A Saudi management consultancy leading institutional transformation and building operational excellence since 2015, across strategy, governance, excellence, standardization and digital transformation."
+
+hero:
+  eyebrow: "Leaderline Management Consultancy · Since 2015"
+  title: "Your partner in business transformation"
+  highlight: "and operational excellence"
+  lead: "We combine global frameworks with a deep understanding of the Saudi market to deliver tangible, measurable results."
+  cta_primary: "Explore our services"
+  cta_secondary: "Contact us"
+  chips: ["EFQM", "KAQA", "ISO", "GRC", "NASQ"]
+
+stats:
+  - value: "2015"
+    label: "Year founded"
+  - value: "10"
+    prefix: "+"
+    label: "Years of consulting experience"
+  - value: "5"
+    label: "Integrated service lines"
+  - value: "20"
+    prefix: "+"
+    label: "International frameworks & standards we apply"
+
+about:
+  eyebrow: "About us"
+  title: "A consulting partner leading institutional transformation and operational excellence since 2015"
+  lead: "We combine global frameworks with a deep understanding of the Saudi market to deliver tangible, measurable results"
+  body:
+    - "Founded in 2015, Leaderline Management Consultancy has earned a leading position in institutional transformation and operational excellence by adopting globally recognized frameworks such as the EFQM Excellence Model and the King Abdulaziz Quality Award (KAQA), alongside international standards in governance, risk management, compliance and audit."
+    - "Our multidisciplinary approach is grounded in data-driven decision-making and digital transformation, combining strategy, training and hands-on implementation to serve clients in the public and private sectors."
+  page_title: "About us"
+  page_lead: "A Saudi management consultancy leading institutional transformation and building operational excellence since 2015"
+
+vision:
+  title: "Vision"
+  text: "To be the leading destination in the Middle East for organizational excellence and consulting, by pioneering transformative strategies, developing advanced methodologies and embedding a culture of continuous improvement."
+mission:
+  title: "Mission"
+  text: "To empower organizations to achieve superior performance and sustainable success through innovative, standards-based methodologies that strengthen operational resilience, regulatory compliance and strategy execution."
+mv_title: "Our mission and vision"
+
+values:
+  eyebrow: "Our values"
+  title: "Seven core values guide everything we deliver"
+  motto: "We Believe in Excellence…"
+  motto_sub: "Values we live in every project, with every client"
+  items:
+    - icon: star
+      title: "Excellence"
+      text: "Exceeding standards and constantly pursuing innovation and improvement."
+    - icon: scale
+      title: "Integrity"
+      text: "Transparency, ethical practice and long-term trust."
+    - icon: users
+      title: "Collaboration"
+      text: "Close partnerships with our clients for shared success."
+    - icon: leaf
+      title: "Sustainability"
+      text: "Aligning strategies with Saudi Vision 2030 for long-term impact."
+    - icon: trend
+      title: "Empowerment"
+      text: "Equipping organizations and individuals with the tools and frameworks to maximize their potential."
+    - icon: refresh
+      title: "Adaptability"
+      text: "Keeping pace with emerging trends and innovative technologies."
+    - icon: focus
+      title: "Client Focus"
+      text: "Tailored solutions built on each client's goals and challenges."
+
+services:
+  eyebrow: "Our services"
+  title: "Five integrated service lines covering the institutional transformation journey"
+  lead: "From strategy to execution and digitalization"
+  page_lead: "Five integrated service lines covering the transformation journey, from strategy to execution and digitalization"
+  items:
+    - key: strategy
+      num: "01"
+      icon: target
+      title: "Strategy & Organizational Development"
+      short: "Aligning organizational capabilities with long-term goals, developing leaders and strengthening organizational agility."
+      headline: "We turn strategic ambition into measurable organizational results"
+      intro: "We deliver strategic success by aligning organizational capabilities with long-term goals, developing leaders and fostering an adaptive organizational culture."
+      subs:
+        - title: "Strategy & Corporate Planning"
+          text: "Actionable strategies aligned with market trends and organizational goals."
+          tags: ["BSC", "OKRs"]
+        - title: "Organizational Design & Restructuring"
+          text: "Agile, scalable structures that raise operational efficiency."
+          tags: ["Lean", "Agile"]
+        - title: "Leadership Development"
+          text: "Identifying and preparing high-potential leaders for continuity and succession."
+          tags: ["360°", "Competency Models"]
+        - title: "Change Management & Cultural Transformation"
+          text: "Smooth transitions that engage stakeholders and address resistance to change."
+          tags: ["Kotter 8-Step", "ADKAR"]
+        - title: "Strategy Execution"
+          text: "Turning strategic objectives into measurable initiatives and action plans."
+          tags: ["Hoshin Kanri", "XPP"]
+        - title: "Project & Program Management"
+          text: "Managing major programs and initiatives efficiently and on time."
+          tags: ["PMBOK", "PRINCE2", "Agile"]
+    - key: governance-risk-compliance
+      num: "02"
+      icon: shield
+      title: "Governance, Risk & Compliance"
+      short: "Integrated frameworks that keep pace with regulations, manage risk effectively and ensure compliance."
+      headline: "We build governance systems that protect the organization and support its decisions"
+      intro: "We help organizations build robust frameworks that keep pace with evolving regulations, manage risk effectively and ensure adherence to local and international standards."
+      subs:
+        - title: "GRC Framework Development"
+          text: "Integrated frameworks ensuring consistent oversight of governance, risk and compliance."
+          tags: ["COSO", "ISO 31000"]
+        - title: "Regulatory Compliance Frameworks"
+          text: "Alignment with CMA, SAMA and anti-money laundering (AML) requirements."
+          tags: ["CMA", "SAMA", "AML"]
+        - title: "Risk Management & Mitigation"
+          text: "Proactively identifying, assessing and treating risks to strengthen organizational resilience."
+          tags: ["Risk Heat Maps", "FMEA"]
+        - title: "Internal Control Assessment"
+          text: "Assessing controls and closing gaps to raise efficiency and reduce fraud."
+          tags: ["Internal Controls"]
+        - title: "Audit & Assurance Services"
+          text: "Verifying process effectiveness against compliance and risk indicators."
+          tags: ["IIA", "ISO 19011"]
+        - title: "Governance Maturity Assessment"
+          text: "A roadmap to develop the governance system, especially in government entities."
+          tags: ["GRC Maturity"]
+    - key: process-excellence
+      num: "03"
+      icon: workflow
+      title: "Process Management & Organizational Excellence"
+      short: "Improving processes, raising efficiency and applying excellence models such as EFQM and KAQA."
+      headline: "We raise process efficiency and embed a culture of organizational excellence"
+      intro: "We improve organizational processes to raise efficiency, embed continuous improvement and build robust value chains, from customer requirements to customer satisfaction."
+      subs:
+        - title: "Process Mapping & Improvement"
+          text: "Reducing waste and improving process flow at every link of the value chain."
+          tags: ["BPMN", "Lean", "Six Sigma"]
+        - title: "Operational Efficiency Programs"
+          text: "Cutting costs and eliminating waste through data-driven improvements."
+          tags: ["Lean Six Sigma"]
+        - title: "Value Chain Management"
+          text: "Shortening lead times and raising profitability through value stream mapping."
+          tags: ["Value Stream Mapping"]
+        - title: "Automation & Innovation Readiness"
+          text: "Re-engineering processes before digitalization to maximize return on investment."
+          tags: ["BRD", "Design Thinking"]
+        - title: "Establishing Organizational & Operational Excellence"
+          text: "Building and running the excellence system, then transferring know-how to the team."
+          tags: ["BOT Model"]
+        - title: "Excellence Model Implementation"
+          text: "Organizational assessment to identify strengths and improvement opportunities and track progress."
+          tags: ["EFQM", "KAQA"]
+    - key: standardization
+      num: "04"
+      icon: award
+      title: "Standardization & International Standards"
+      short: "Supporting ISO certification and its maintenance, and building audit frameworks."
+      headline: "We support organizations from gap analysis all the way to certification"
+      intro: "We provide end-to-end support in implementing international standards and achieving and maintaining certification, while building internal capabilities to ensure sustainability."
+      subs:
+        - title: "International Certification Support"
+          text: "Gap analysis, documentation and internal audit through to registration."
+          tags: ["ISO", "BS", "HACCP", "BRC"]
+        - title: "Custom Standards & Manuals Development"
+          text: "Internal standards tailored to the organization's needs and requirements."
+          tags: ["Benchmarking"]
+        - title: "Audit Framework Development & Integration"
+          text: "Systematic, transparent audit frameworks integrated with existing governance structures."
+          tags: ["COSO"]
+        - title: "Training & Capacity Building"
+          text: "Tailored workshops, e-learning and on-the-job training."
+          tags: ["Workshops", "e-Learning"]
+        - title: "Continuous Compliance Monitoring"
+          text: "KPIs, dashboards and root cause analysis."
+          tags: ["KPIs", "Dashboards", "RCA"]
+        - title: "Gap Analysis & Benchmarking"
+          text: "Maturity assessment and benchmarking against global best practices."
+          tags: ["Maturity Assessment"]
+    - key: digital-transformation
+      num: "05"
+      icon: chip
+      title: "Digital Transformation"
+      short: "Digital strategies, data analytics and process automation through specialized solutions."
+      headline: "We harness technology to accelerate transformation and enable data-driven decisions"
+      intro: "We design comprehensive digital strategies that link technology initiatives to growth goals, and digitize management and audit systems through specialized tools."
+      subs:
+        - title: "Digital Strategy Development"
+          text: "A technology roadmap and return-driven digital investments."
+          tags: ["Roadmap", "ROI", "Enterprise Architecture"]
+        - title: "Technology & Innovation Enablement"
+          text: "Identifying and deploying modern solutions and embedding a culture of innovation."
+          tags: ["Innovation Sprints", "Prototyping"]
+        - title: "Data Analytics & Insights"
+          text: "Data warehouses and advanced analytics to support decision-making."
+          tags: ["BI", "Data Governance"]
+        - title: "Process Automation & Digital Tools"
+          text: "Automating manual tasks and seamlessly integrating digital solutions."
+          tags: ["RPA", "GRC Software"]
+
+nasq:
+  name: "NASQ"
+  label: "Our in-house digital platform"
+  text: "An integrated solution that digitizes Integrated Management Systems (IMS), risk-based internal audit and end-to-end risk management."
+  points: ["Integrated Management Systems (IMS)", "Risk-based internal audit", "End-to-end risk management"]
+
+method:
+  eyebrow: "How we work"
+  title: "An integrated methodology from diagnosis to sustainability"
+  lead: "A proven methodology, global frameworks and sector expertise that ensure lasting results"
+  steps:
+    - title: "Diagnosis"
+      text: "Studying the current state and analyzing gaps against best practices and standards."
+      phase: "PLAN"
+    - title: "Design"
+      text: "Building solutions, frameworks and policies tailored to the organization's needs."
+      phase: "PLAN"
+    - title: "Implementation"
+      text: "Deploying solutions on the ground with training and knowledge transfer to teams."
+      phase: "DO"
+    - title: "Measurement & Sustainability"
+      text: "Monitoring KPIs, auditing and continuous improvement."
+      phase: "CHECK & ACT"
+
+sectors:
+  eyebrow: "Sectors we serve"
+  title: "Expertise across the economy's leading sectors"
+  items:
+    - icon: landmark
+      title: "Public Sector"
+      text: "Strategic advisory services for government entities and public institutions"
+    - icon: cap
+      title: "Education Sector"
+      text: "Improving the performance of universities, schools and education and training bodies"
+    - icon: factory
+      title: "Industrial Sector"
+      text: "Raising process efficiency and quality in factories and supply chains"
+    - icon: heart
+      title: "Healthcare Sector"
+      text: "Improving the performance of hospitals and medical centers and the quality of healthcare"
+
+why:
+  eyebrow: "Why Leaderline?"
+  title: "Four reasons we are your ideal partner"
+  items:
+    - title: "Local Expertise, Global Standards"
+      text: "A deep understanding of the Saudi market and its regulatory landscape, applying the best international frameworks and practices."
+    - title: "From Strategy to Execution"
+      text: "We combine strategy, training and hands-on implementation to deliver tangible, measurable results."
+    - title: "Knowledge Transfer & Capacity Building"
+      text: "Our Build-Operate-Transfer (BOT) model sustains improvement after the project ends."
+    - title: "Our Own Digital Solutions"
+      text: "Our in-house NASQ platform, alongside specialized GRC software."
+
+achievements:
+  title: "Achievements we are proud of"
+  efqm_title: "EFQM 4 & 5 Stars"
+  efqm_text: "We have guided many of our clients to 4- and 5-Star recognition from the European Foundation for Quality Management (EFQM)."
+  firsts_title: "First to implement these standards"
+  firsts:
+    - std: "ISO 30401"
+      label: "First in the Kingdom"
+    - std: "ISO 26000"
+      label: "First in the Kingdom"
+    - std: "BS 16000"
+      label: "First in the Region"
+    - std: "ISO 44001"
+      label: "First in the Kingdom"
+    - std: "ISO 42001"
+      label: "First in the World"
+
+commitment:
+  eyebrow: "Our commitment"
+  title: "Our commitment goes beyond the project"
+  items:
+    - icon: gem
+      title: "Quality & Innovation"
+      text: "We uphold rigorous quality assurance standards and invest in leading methodologies that give our clients a sustainable competitive edge in a fast-changing market."
+    - icon: book
+      title: "Thought Leadership"
+      text: "We contribute to advancing knowledge in governance, risk and compliance through specialized research and participation in forums and conferences."
+    - icon: users
+      title: "Social Responsibility"
+      text: "We lead community and environmental initiatives and are committed to responsible resource use and eco-friendly growth."
+
+clients:
+  eyebrow: "Our clients"
+  gov_title: "Proud to be trusted by the Kingdom's leading government and semi-government entities"
+  pvt_title: "Success partners from leading private-sector companies and institutions"
+  gov_label: "Government & semi-government"
+  pvt_label: "Private sector"
+
+cta:
+  title: "Let's build excellence together"
+  text: "We Believe in Excellence… Talk to our team about your organization's transformation journey."
+  button: "Contact us"
+
+contact:
+  eyebrow: "Contact us"
+  title: "Let's build excellence together"
+  lead: "We'd be glad to hear about your organization's needs. Write to us or call us directly."
+  phone: "+966 53 620 3055"
+  phone_link: "+966536203055"
+  email: "info@lmc.sa"
+  address: "Al Masif District, Riyadh"
+  country: "Kingdom of Saudi Arabia"
+  web: "leaderline.com.sa"
+  linkedin: "https://sa.linkedin.com/company/leaderline-lmc/"
+  linkedin_label: "leaderline-lmc"
+  form:
+    title: "Send us a message"
+    name: "Name"
+    org: "Organization"
+    email: "Email"
+    phone: "Mobile number"
+    message: "Message"
+    submit: "Send"

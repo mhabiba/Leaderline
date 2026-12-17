@@ -1,0 +1,8 @@
+<div class="stats">
+  {{- range . }}
+  <div class="stat reveal">
+    <div class="stat-num"><span class="pfx">{{ .prefix }}</span><span data-count="{{ .value }}">{{ .value }}</span></div>
+    <div class="stat-label">{{ .label }}</div>
+  </div>
+  {{- end }}
+</div>

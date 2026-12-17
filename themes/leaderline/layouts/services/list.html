@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{- $d := index .Site.Data .Site.Language.Lang -}}
+{{- $p := $d.profile -}}
+{{ partial "page-hero.html" (dict "eyebrow" $p.services.eyebrow "title" $p.services.title "lead" $p.services.page_lead) }}
+<section class="section">
+  <div class="container">{{ partial "services-grid.html" $p }}</div>
+</section>
+<section class="section method dark">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow light">{{ $p.method.eyebrow }}</span>
+      <h2>{{ $p.method.title }}</h2>
+    </div>
+    <ol class="steps">
+      {{- range $i, $s := $p.method.steps }}
+      <li class="step reveal" style="--d:{{ mul $i 120 }}ms"><span class="step-num"><b>0{{ add $i 1 }}</b></span><h3>{{ $s.title }}</h3><p>{{ $s.text }}</p><span class="step-phase">{{ $s.phase }}</span></li>
+      {{- end }}
+    </ol>
+  </div>
+</section>
+{{ partial "cta.html" $p }}
+{{ end }}

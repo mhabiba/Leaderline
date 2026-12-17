@@ -1,68 +1,50 @@
-- id: nav_button
-  translation: تواصل معنا
-- id: service_subtitle
-  translation: أفضل الخدمات
-- id: service_title
-  translation: الخدمات التي نقدمها
-- id: project_subtitle
-  translation: أعمالنا
-- id: project_title
-  translation: اخر المشاريع
-- id: blog_subtitle
-  translation: اخر الأخبار
-- id: blog_title
-  translation: اخبار الشركة
+- id: home
+  translation: "الرئيسية"
+- id: about
+  translation: "من نحن"
 - id: services
-  translation: الخدمات
+  translation: "خدماتنا"
+- id: clients
+  translation: "عملاؤنا"
+- id: how_we_work
+  translation: "كيف نعمل"
+- id: contact
+  translation: "تواصل معنا"
+- id: all_services
+  translation: "جميع الخدمات"
+- id: learn_more
+  translation: "اعرف المزيد"
+- id: other_services
+  translation: "خدمات أخرى"
+- id: what_we_offer
+  translation: "ما نقدمه"
+- id: menu
+  translation: "القائمة"
+- id: switch_lang
+  translation: "English"
+- id: switch_lang_short
+  translation: "EN"
 - id: quick_links
-  translation: روابط سريعة
-- id: contact_us
-  translation: تواصل معنا
-- id: contact_form
-  translation: طلب التواصل
-- id: submit
-  translation: ارسال
-- id: buy_now
-  translation: اشتري الان
-- id: service_brochure
-  translation: بروشور الخدمة
-- id: download_pdf
-  translation: Download pdf
-- id: opening_hours
-  translation: ساعات العمل
-- id: contact_info
-  translation: معلومات التواصل
-- id: follow_on_social
-  translation: تابعنا على وسائل التواصل الإجتماعي
-- id: cv
-  translation: خبراء ليدرلاين
-- id: overview
-  translation: نظرة عامة
-- id: project_name
-  translation: اسم المشروع
-- id: live_demo
-  translation: Watch Live Demo
-- id: case_study
-  translation: Complete Case Study
-- id: free_consultation
-  translation: اطلب الخدمة
-- id: all
-  translation: All
-- id: posted_by
-  translation: بقلم
-- id: share
-  translation: مشاركة
-- id: name
-  translation: الاسم
-- id: company
-  translation: الشركة أو الجهة
-- id: mobile
-  translation: رقم الجوال
+  translation: "روابط سريعة"
+- id: legal
+  translation: "إخلاء المسؤولية"
+- id: privacy
+  translation: "سياسة الخصوصية"
+- id: terms
+  translation: "الشروط والأحكام"
+- id: sitemap
+  translation: "خريطة الموقع"
+- id: rights
+  translation: "جميع الحقوق محفوظة"
+- id: back_home
+  translation: "العودة إلى الصفحة الرئيسية"
+- id: not_found
+  translation: "الصفحة غير موجودة"
+- id: phone
+  translation: "الهاتف"
 - id: email
-  translation: البريد الإلكتروني
-- id: subject
-  translation: الموضوع
-- id: question
-  translation: اكتب استفساراتك هنا...
-- id: read_button
-  translation: قراءة المزيد
+  translation: "البريد الإلكتروني"
+- id: address
+  translation: "العنوان"
+- id: skip
+  translation: "انتقل إلى المحتوى"

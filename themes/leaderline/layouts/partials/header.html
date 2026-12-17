@@ -1,0 +1,38 @@
+{{- $d := index .Site.Data .Site.Language.Lang -}}
+{{- $p := $d.profile -}}
+{{- $cur := . -}}
+<header class="site-header{{ if .IsHome }} is-home{{ end }}" data-header>
+  <div class="container nav-wrap">
+    <a class="brand" href="{{ "/" | relLangURL }}" aria-label="{{ $p.brand.full }}">
+      {{ partial "logo.html" . }}
+      <span class="brand-text"><strong>{{ $p.brand.name }}</strong><small>{{ $p.brand.sub }}</small></span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="{{ i18n "menu" }}">
+      <ul>
+        <li><a href="{{ "/" | relLangURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ i18n "home" }}</a></li>
+        <li><a href="{{ "about/" | relLangURL }}"{{ if eq .Section "about" }} aria-current="page"{{ end }}>{{ i18n "about" }}</a></li>
+        <li class="has-sub">
+          <a href="{{ "services/" | relLangURL }}"{{ if eq .Section "services" }} aria-current="page"{{ end }}>{{ i18n "services" }}</a>
+          <div class="sub">
+            {{- range $p.services.items }}
+            <a href="{{ printf "services/%s/" .key | relLangURL }}"><span class="sub-num">{{ .num }}</span>{{ .title }}</a>
+            {{- end }}
+          </div>
+        </li>
+        <li><a href="{{ "/" | relLangURL }}#clients">{{ i18n "clients" }}</a></li>
+        <li><a href="{{ "contact/" | relLangURL }}"{{ if eq .Section "contact" }} aria-current="page"{{ end }}>{{ i18n "contact" }}</a></li>
+      </ul>
+      <a class="btn btn-gold nav-cta-mobile" href="{{ "contact/" | relLangURL }}">{{ $p.cta.button }}</a>
+    </nav>
+    <div class="nav-actions">
+      {{- $other := "" -}}
+      {{- range .Translations }}{{ $other = .RelPermalink }}{{ end -}}
+      {{- if not $other }}{{ range .Site.Home.AllTranslations }}{{ if ne .Language.Lang $cur.Site.Language.Lang }}{{ $other = .RelPermalink }}{{ end }}{{ end }}{{ end }}
+      <a class="lang-switch" href="{{ $other }}" hreflang="{{ if eq .Site.Language.Lang "ar" }}en{{ else }}ar{{ end }}" title="{{ i18n "switch_lang" }}">{{ partial "icon.html" "globe" }}<span>{{ i18n "switch_lang_short" }}</span></a>
+      <a class="btn btn-gold nav-cta" href="{{ "contact/" | relLangURL }}">{{ $p.cta.button }}</a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="{{ i18n "menu" }}" data-nav-toggle>
+        <span class="i-open">{{ partial "icon.html" "menu" }}</span><span class="i-close">{{ partial "icon.html" "close" }}</span>
+      </button>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,9 @@
+<section class="page-hero">
+  <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="grid-lines"></span></div>
+  <div class="container page-hero-inner">
+    {{ with .crumb }}<nav class="crumbs" aria-label="breadcrumb">{{ . | safeHTML }}</nav>{{ end }}
+    {{ with .eyebrow }}<span class="eyebrow light">{{ . }}</span>{{ end }}
+    <h1>{{ .title }}</h1>
+    {{ with .lead }}<p class="lead">{{ . }}</p>{{ end }}
+  </div>
+</section>

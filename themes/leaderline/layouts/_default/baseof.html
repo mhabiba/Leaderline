@@ -1,0 +1,15 @@
+{{- $lang := .Site.Language.Lang -}}
+<!DOCTYPE html>
+<html lang="{{ $lang }}" dir="{{ if eq $lang "ar" }}rtl{{ else }}ltr{{ end }}">
+{{ partial "head.html" . }}
+<body class="lang-{{ $lang }} {{ block "bodyclass" . }}{{ end }}">
+<a class="skip" href="#main">{{ i18n "skip" }}</a>
+{{ partial "header.html" . }}
+<main id="main">
+{{ block "main" . }}{{ end }}
+</main>
+{{ partial "footer.html" . }}
+{{ $js := resources.Get "js/main.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+</body>
+</html>

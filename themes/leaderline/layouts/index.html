@@ -1,0 +1,127 @@
+{{ define "bodyclass" }}home{{ end }}
+{{ define "main" }}
+{{- $d := index .Site.Data .Site.Language.Lang -}}
+{{- $p := $d.profile -}}
+
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    <span class="grid-lines"></span>
+  </div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow light reveal">{{ $p.hero.eyebrow }}</span>
+      <h1 class="reveal" style="--d:80ms">{{ $p.hero.title }} <span class="hl">{{ $p.hero.highlight }}</span></h1>
+      <p class="lead reveal" style="--d:160ms">{{ $p.hero.lead }}</p>
+      <div class="hero-actions reveal" style="--d:240ms">
+        <a class="btn btn-gold btn-lg" href="{{ "services/" | relLangURL }}">{{ $p.hero.cta_primary }} {{ partial "icon.html" "arrow" }}</a>
+        <a class="btn btn-ghost btn-lg" href="{{ "contact/" | relLangURL }}">{{ $p.hero.cta_secondary }}</a>
+      </div>
+      <ul class="hero-chips reveal" style="--d:320ms">{{ range $p.hero.chips }}<li>{{ . }}</li>{{ end }}</ul>
+    </div>
+    <div class="hero-art reveal" style="--d:200ms" aria-hidden="true">
+      <div class="frame f1"></div>
+      <div class="frame f2"></div>
+      <div class="hero-logo">{{ partial "logo.html" . }}</div>
+      <div class="float-card fc1"><span class="stars">{{ range seq 5 }}{{ partial "icon.html" "star" }}{{ end }}</span><strong>{{ $p.achievements.efqm_title }}</strong></div>
+      <div class="float-card fc2"><strong>ISO 42001</strong><span>{{ (index $p.achievements.firsts 4).label }}</span></div>
+      <div class="float-card fc3"><span class="motto">{{ $p.brand.motto }}</span></div>
+    </div>
+  </div>
+  <div class="container hero-stats">{{ partial "stats.html" $p.stats }}</div>
+</section>
+
+<section class="section about-teaser">
+  <div class="container split">
+    <div class="reveal">
+      <span class="eyebrow">{{ $p.about.eyebrow }}</span>
+      <h2>{{ $p.about.title }}</h2>
+    </div>
+    <div class="reveal" style="--d:100ms">
+      <p class="lead-dark">{{ $p.about.lead }}</p>
+      <p>{{ index $p.about.body 0 }}</p>
+      <a class="link-arrow" href="{{ "about/" | relLangURL }}">{{ i18n "learn_more" }} {{ partial "icon.html" "arrow" }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section services-sec" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">{{ $p.services.eyebrow }}</span>
+      <h2>{{ $p.services.title }}</h2>
+      <p>{{ $p.services.lead }}</p>
+    </div>
+    {{ partial "services-grid.html" $p }}
+  </div>
+</section>
+
+<section class="section method dark" id="how-we-work">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow light">{{ $p.method.eyebrow }}</span>
+      <h2>{{ $p.method.title }}</h2>
+      <p>{{ $p.method.lead }}</p>
+    </div>
+    <ol class="steps">
+      {{- range $i, $s := $p.method.steps }}
+      <li class="step reveal" style="--d:{{ mul $i 120 }}ms">
+        <span class="step-num"><b>0{{ add $i 1 }}</b></span>
+        <h3>{{ $s.title }}</h3>
+        <p>{{ $s.text }}</p>
+        <span class="step-phase">{{ $s.phase }}</span>
+      </li>
+      {{- end }}
+    </ol>
+  </div>
+</section>
+
+<section class="section why">
+  <div class="container why-grid">
+    <div>
+      <div class="section-head reveal">
+        <span class="eyebrow">{{ $p.why.eyebrow }}</span>
+        <h2>{{ $p.why.title }}</h2>
+      </div>
+      <ol class="why-list">
+        {{- range $i, $w := $p.why.items }}
+        <li class="reveal" style="--d:{{ mul $i 90 }}ms"><span class="why-num">0{{ add $i 1 }}</span><div><h3>{{ $w.title }}</h3><p>{{ $w.text }}</p></div></li>
+        {{- end }}
+      </ol>
+    </div>
+    <aside class="achv reveal" style="--d:150ms">
+      <span class="eyebrow light">{{ $p.achievements.title }}</span>
+      <div class="stars big">{{ range seq 5 }}{{ partial "icon.html" "star" }}{{ end }}</div>
+      <h3>{{ $p.achievements.efqm_title }}</h3>
+      <p>{{ $p.achievements.efqm_text }}</p>
+      <h4>{{ $p.achievements.firsts_title }}</h4>
+      <ul class="firsts">
+        {{- range $p.achievements.firsts }}<li><strong dir="ltr">{{ .std }}</strong><span>{{ .label }}</span></li>{{ end }}
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="section sectors-sec">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">{{ $p.sectors.eyebrow }}</span>
+      <h2>{{ $p.sectors.title }}</h2>
+    </div>
+    <div class="sector-grid">
+      {{- range $i, $s := $p.sectors.items }}
+      <div class="sector reveal" style="--d:{{ mul $i 90 }}ms">
+        <span class="sector-num">0{{ add $i 1 }}</span>
+        <span class="sector-icon">{{ partial "icon.html" $s.icon }}</span>
+        <h3>{{ $s.title }}</h3>
+        <p>{{ $s.text }}</p>
+      </div>
+      {{- end }}
+    </div>
+  </div>
+</section>
+
+{{ partial "clients.html" (dict "p" $p "site" .Site "mode" "marquee") }}
+
+{{ partial "cta.html" $p }}
+{{ end }}

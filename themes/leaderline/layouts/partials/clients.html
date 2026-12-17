@@ -1,0 +1,35 @@
+{{- $p := .p -}}
+{{- $site := .site -}}
+{{- $mode := .mode -}}
+<section class="section clients" id="clients">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">{{ $p.clients.eyebrow }}</span>
+      <h2>{{ $p.clients.gov_title }}</h2>
+    </div>
+  </div>
+  {{- range $grp := slice "gov" "pvt" }}
+  {{- $n := cond (eq $grp "gov") $site.Params.clients_gov $site.Params.clients_pvt -}}
+  {{- $label := cond (eq $grp "gov") $p.clients.gov_label $p.clients.pvt_label -}}
+  {{- if eq $mode "grid" }}
+  <div class="container">
+    <h3 class="logo-group-title reveal">{{ $label }}</h3>
+    {{- if eq $grp "pvt" }}<p class="logo-group-sub reveal">{{ $p.clients.pvt_title }}</p>{{ end }}
+    <ul class="logo-grid reveal">
+      {{- range seq $n }}<li><img src="{{ printf "images/clients/%s/%02d.webp" $grp . | relURL }}" alt="" loading="lazy" decoding="async"></li>{{ end }}
+    </ul>
+  </div>
+  {{- else }}
+  {{- if eq $grp "pvt" }}<div class="container"><p class="logo-group-sub reveal">{{ $p.clients.pvt_title }}</p></div>{{ end }}
+  <div class="marquee{{ if eq $grp "pvt" }} reverse{{ end }}" aria-label="{{ $label }}">
+    <div class="marquee-track">
+      {{- range $k := slice 1 2 }}
+      <ul{{ if eq $k 2 }} aria-hidden="true"{{ end }}>
+        {{- range seq $n }}<li><img src="{{ printf "images/clients/%s/%02d.webp" $grp . | relURL }}" alt="" decoding="async"></li>{{ end }}
+      </ul>
+      {{- end }}
+    </div>
+  </div>
+  {{- end }}
+  {{- end }}
+</section>

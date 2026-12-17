@@ -1,0 +1,4 @@
+{{ define "main" }}
+{{ partial "page-hero.html" (dict "title" "404" "lead" (i18n "not_found")) }}
+<section class="section"><div class="container narrow center"><a class="btn btn-gold btn-lg" href="{{ "/" | relLangURL }}">{{ i18n "back_home" }}</a></div></section>
+{{ end }}

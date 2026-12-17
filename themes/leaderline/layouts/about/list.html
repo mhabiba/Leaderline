@@ -1,0 +1,75 @@
+{{ define "main" }}
+{{- $d := index .Site.Data .Site.Language.Lang -}}
+{{- $p := $d.profile -}}
+{{ partial "page-hero.html" (dict "eyebrow" $p.brand.full "title" $p.about.page_title "lead" $p.about.page_lead) }}
+
+<section class="section">
+  <div class="container split">
+    <div class="reveal">
+      <span class="eyebrow">{{ $p.about.eyebrow }}</span>
+      <h2>{{ $p.about.title }}</h2>
+      <p class="lead-dark">{{ $p.about.lead }}</p>
+    </div>
+    <div class="prose reveal" style="--d:100ms">
+      {{ range $p.about.body }}<p>{{ . }}</p>{{ end }}
+    </div>
+  </div>
+  <div class="container"><div class="stats-light">{{ partial "stats.html" $p.stats }}</div></div>
+</section>
+
+<section class="section soft">
+  <div class="container">
+    <div class="section-head center reveal"><h2>{{ $p.mv_title }}</h2></div>
+    <div class="mv-grid">
+      <div class="mv-card dark-card reveal"><span class="mv-icon">{{ partial "icon.html" "eye" }}</span><h3>{{ $p.vision.title }}</h3><p>{{ $p.vision.text }}</p></div>
+      <div class="mv-card reveal" style="--d:100ms"><span class="mv-icon">{{ partial "icon.html" "flag" }}</span><h3>{{ $p.mission.title }}</h3><p>{{ $p.mission.text }}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">{{ $p.values.eyebrow }}</span>
+      <h2>{{ $p.values.title }}</h2>
+    </div>
+    <div class="values-grid">
+      {{- range $i, $v := $p.values.items }}
+      <div class="value reveal" style="--d:{{ mul $i 60 }}ms"><span class="value-icon">{{ partial "icon.html" $v.icon }}</span><h3>{{ $v.title }}</h3><p>{{ $v.text }}</p></div>
+      {{- end }}
+      <div class="value value-motto reveal" style="--d:420ms"><strong>{{ $p.values.motto }}</strong><p>{{ $p.values.motto_sub }}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">{{ $p.commitment.eyebrow }}</span>
+      <h2>{{ $p.commitment.title }}</h2>
+    </div>
+    <div class="commit-grid">
+      {{- range $i, $c := $p.commitment.items }}
+      <div class="commit reveal" style="--d:{{ mul $i 90 }}ms"><span class="commit-icon">{{ partial "icon.html" $c.icon }}</span><h3>{{ $c.title }}</h3><p>{{ $c.text }}</p></div>
+      {{- end }}
+    </div>
+  </div>
+</section>
+
+<section class="section sectors-sec">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">{{ $p.sectors.eyebrow }}</span>
+      <h2>{{ $p.sectors.title }}</h2>
+    </div>
+    <div class="sector-grid">
+      {{- range $i, $s := $p.sectors.items }}
+      <div class="sector reveal" style="--d:{{ mul $i 90 }}ms"><span class="sector-num">0{{ add $i 1 }}</span><span class="sector-icon">{{ partial "icon.html" $s.icon }}</span><h3>{{ $s.title }}</h3><p>{{ $s.text }}</p></div>
+      {{- end }}
+    </div>
+  </div>
+</section>
+
+{{ partial "clients.html" (dict "p" $p "site" .Site "mode" "grid") }}
+{{ partial "cta.html" $p }}
+{{ end }}

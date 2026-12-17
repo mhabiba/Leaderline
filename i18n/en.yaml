@@ -1,68 +1,50 @@
-- id: nav_button
-  translation: Contact Us
-- id: service_subtitle
-  translation: Best Service
-- id: service_title
-  translation: Service We Provide
-- id: project_subtitle
-  translation: Our Works
-- id: project_title
-  translation: Latest Projects
-- id: blog_subtitle
-  translation: Latest News
-- id: blog_title
-  translation: Company News
+- id: home
+  translation: "Home"
+- id: about
+  translation: "About"
 - id: services
-  translation: Services
+  translation: "Services"
+- id: clients
+  translation: "Clients"
+- id: how_we_work
+  translation: "How we work"
+- id: contact
+  translation: "Contact"
+- id: all_services
+  translation: "All services"
+- id: learn_more
+  translation: "Learn more"
+- id: other_services
+  translation: "Other services"
+- id: what_we_offer
+  translation: "What we offer"
+- id: menu
+  translation: "Menu"
+- id: switch_lang
+  translation: "العربية"
+- id: switch_lang_short
+  translation: "ع"
 - id: quick_links
-  translation: Quick Links
-- id: contact_us
-  translation: Contact Us
-- id: contact_form
-  translation: Contact Form
-- id: submit
-  translation: Submit
-- id: buy_now
-  translation: Buy Now
-- id: service_brochure
-  translation: Service Brochure
-- id: download_pdf
-  translation: Download pdf
-- id: opening_hours
-  translation: Opening Hours
-- id: contact_info
-  translation: Contact Information
-- id: follow_on_social
-  translation: Follow on Social
-- id: cv
-  translation: Professional CV
-- id: overview
-  translation: Overview
-- id: project_name
-  translation: Project Name
-- id: live_demo
-  translation: Watch Live Demo
-- id: case_study
-  translation: Complete Case Study
-- id: free_consultation
-  translation: Request a Quotation
-- id: all
-  translation: All
-- id: posted_by
-  translation: Posted By
-- id: share
-  translation: Share
-- id: name
-  translation: Name
-- id: company
-  translation: Company
-- id: mobile
-  translation: Mobile Number
+  translation: "Quick links"
+- id: legal
+  translation: "Legal disclaimer"
+- id: privacy
+  translation: "Privacy policy"
+- id: terms
+  translation: "Terms & conditions"
+- id: sitemap
+  translation: "Sitemap"
+- id: rights
+  translation: "All rights reserved"
+- id: back_home
+  translation: "Back to home page"
+- id: not_found
+  translation: "Page not found"
+- id: phone
+  translation: "Phone"
 - id: email
-  translation: Email Address
-- id: subject
-  translation: Subject
-- id: question
-  translation: Your Question Here...
-- id: read_button
-  translation: Read More
+  translation: "Email"
+- id: address
+  translation: "Address"
+- id: skip
+  translation: "Skip to content"

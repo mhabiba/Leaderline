@@ -1,0 +1,58 @@
+{{ define "main" }}
+{{- $d := index .Site.Data .Site.Language.Lang -}}
+{{- $p := $d.profile -}}
+{{- $key := .Params.key -}}
+{{- $s := index (where $p.services.items "key" $key) 0 -}}
+{{- $crumb := printf `<a href="%s">%s</a><span>/</span><a href="%s">%s</a>` ("/" | relLangURL) (i18n "home") ("services/" | relLangURL) (i18n "services") -}}
+<section class="page-hero svc-hero">
+  <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="grid-lines"></span></div>
+  <div class="container svc-hero-inner">
+    <div>
+      <nav class="crumbs" aria-label="breadcrumb">{{ $crumb | safeHTML }}</nav>
+      <span class="eyebrow light">{{ $p.services.eyebrow }} · {{ $s.num }}</span>
+      <h1>{{ $s.title }}</h1>
+      <p class="lead">{{ $s.intro }}</p>
+    </div>
+    <div class="svc-hero-badge" aria-hidden="true"><span class="big-num">{{ $s.num }}</span><span class="svc-hero-icon">{{ partial "icon.html" $s.icon }}</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">{{ i18n "what_we_offer" }}</span>
+      <h2>{{ $s.headline }}</h2>
+    </div>
+    <div class="sub-grid">
+      {{- range $i, $x := $s.subs }}
+      <article class="sub-card reveal" style="--d:{{ mul $i 70 }}ms">
+        <span class="sub-idx">{{ printf "%02d" (add $i 1) }}</span>
+        <h3>{{ $x.title }}</h3>
+        <p>{{ $x.text }}</p>
+        <ul class="tags">{{ range $x.tags }}<li dir="ltr">{{ . }}</li>{{ end }}</ul>
+      </article>
+      {{- end }}
+      {{- if eq $key "digital-transformation" }}
+      <article class="sub-card nasq-card reveal" style="--d:300ms">
+        <span class="nasq-word">{{ $p.nasq.name }}</span>
+        <h3>{{ $p.nasq.label }}</h3>
+        <p>{{ $p.nasq.text }}</p>
+        <ul class="checks">{{ range $p.nasq.points }}<li>{{ partial "icon.html" "check" }}{{ . }}</li>{{ end }}</ul>
+      </article>
+      {{- end }}
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="container">
+    <div class="section-head reveal"><h2>{{ i18n "other_services" }}</h2></div>
+    <div class="other-svc">
+      {{- range $p.services.items }}{{ if ne .key $key }}
+      <a class="other reveal" href="{{ printf "services/%s/" .key | relLangURL }}"><span class="svc-num">{{ .num }}</span><span class="other-icon">{{ partial "icon.html" .icon }}</span><strong>{{ .title }}</strong>{{ partial "icon.html" "arrow" }}</a>
+      {{- end }}{{ end }}
+    </div>
+  </div>
+</section>
+{{ partial "cta.html" $p }}
+{{ end }}

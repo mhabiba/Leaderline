@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{- $d := index .Site.Data .Site.Language.Lang -}}
+{{- $p := $d.profile -}}
+{{- $c := $p.contact -}}
+{{ partial "page-hero.html" (dict "eyebrow" $c.eyebrow "title" $c.title "lead" $c.lead) }}
+<section class="section">
+  <div class="container contact-grid">
+    <div class="contact-cards">
+      <a class="c-card reveal" href="tel:{{ $c.phone_link }}"><span class="c-icon">{{ partial "icon.html" "phone" }}</span><span><small>{{ i18n "phone" }}</small><strong dir="ltr">{{ $c.phone }}</strong></span></a>
+      <a class="c-card reveal" style="--d:80ms" href="mailto:{{ $c.email }}"><span class="c-icon">{{ partial "icon.html" "mail" }}</span><span><small>{{ i18n "email" }}</small><strong>{{ $c.email }}</strong></span></a>
+      <div class="c-card reveal" style="--d:160ms"><span class="c-icon">{{ partial "icon.html" "pin" }}</span><span><small>{{ i18n "address" }}</small><strong>{{ $c.address }}</strong><em>{{ $c.country }}</em></span></div>
+      <a class="c-card reveal" style="--d:240ms" href="{{ $c.linkedin }}" target="_blank" rel="noopener"><span class="c-icon">{{ partial "icon.html" "linkedin" }}</span><span><small>LinkedIn</small><strong>{{ $c.linkedin_label }}</strong></span></a>
+      <p class="motto-line reveal">{{ $p.brand.motto }}</p>
+    </div>
+    <form class="contact-form reveal" style="--d:120ms" action="{{ .Site.Params.contact_form_action }}" method="POST">
+      <h2>{{ $c.form.title }}</h2>
+      <div class="f-row">
+        <label><span>{{ $c.form.name }}</span><input type="text" name="name" required autocomplete="name"></label>
+        <label><span>{{ $c.form.org }}</span><input type="text" name="organization" autocomplete="organization"></label>
+      </div>
+      <div class="f-row">
+        <label><span>{{ $c.form.email }}</span><input type="email" name="email" required autocomplete="email" dir="ltr"></label>
+        <label><span>{{ $c.form.phone }}</span><input type="tel" name="phone" autocomplete="tel" dir="ltr"></label>
+      </div>
+      <label><span>{{ $c.form.message }}</span><textarea name="message" rows="5" required></textarea></label>
+      <input type="hidden" name="_gotcha" style="display:none !important">
+      <button class="btn btn-gold btn-lg" type="submit">{{ $c.form.submit }} {{ partial "icon.html" "arrow" }}</button>
+    </form>
+  </div>
+</section>
+{{ end }}

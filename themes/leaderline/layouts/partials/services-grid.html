@@ -1,0 +1,18 @@
+{{- $p := . -}}
+<div class="svc-grid">
+  {{- range $i, $s := $p.services.items }}
+  <a class="svc-card reveal" style="--d:{{ mul $i 70 }}ms" href="{{ printf "services/%s/" $s.key | relLangURL }}">
+    <span class="svc-num">{{ $s.num }}</span>
+    <span class="svc-icon">{{ partial "icon.html" $s.icon }}</span>
+    <h3>{{ $s.title }}</h3>
+    <p>{{ $s.short }}</p>
+    <span class="svc-more">{{ i18n "learn_more" }} {{ partial "icon.html" "arrow" }}</span>
+  </a>
+  {{- end }}
+  <div class="svc-card svc-nasq reveal" style="--d:350ms">
+    <span class="svc-icon">{{ partial "icon.html" "layers" }}</span>
+    <span class="nasq-word">{{ $p.nasq.name }}</span>
+    <p class="nasq-label">{{ $p.nasq.label }}</p>
+    <p>{{ $p.nasq.text }}</p>
+  </div>
+</div>

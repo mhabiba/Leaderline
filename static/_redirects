@@ -1,0 +1,18 @@
+# Old (2023) service pages -> new service lines (2026 profile)
+/service/business_management_solutions/  /services/strategy/  301
+/service/compliance/risk-management/  /services/governance-risk-compliance/  301
+/service/compliance/*  /services/standardization/  301
+/service/gap-analysis-and-mgt-audits/  /services/standardization/  301
+/service/knowledge-transfer/  /services/standardization/  301
+/service/*  /services/  301
+/service  /services/  301
+/en/service/business_management_solutions/  /en/services/strategy/  301
+/en/service/compliance/risk-management/  /en/services/governance-risk-compliance/  301
+/en/service/compliance/*  /en/services/standardization/  301
+/en/service/gap-analysis-and-mgt-audits/  /en/services/standardization/  301
+/en/service/knowledge-transfer/  /en/services/standardization/  301
+/en/service/*  /en/services/  301
+/en/service  /en/services/  301
+/blog/*  /  301
+/en/blog/*  /en/  301
+/ar/*  /:splat  301
