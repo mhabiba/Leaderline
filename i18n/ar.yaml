@@ -48,3 +48,7 @@
   translation: "العنوان"
 - id: skip
   translation: "انتقل إلى المحتوى"
+- id: photo_team_alt
+  translation: "فريق عمل يتعاون في اجتماع داخل مكتب"
+- id: photo_advisor_alt
+  translation: "مستشار يشرح خلال اجتماع عمل"

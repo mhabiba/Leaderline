@@ -22,7 +22,7 @@
     <div class="hero-art reveal" style="--d:200ms" aria-hidden="true">
       <div class="frame f1"></div>
       <div class="frame f2"></div>
-      <div class="hero-logo">{{ partial "logo.html" . }}</div>
+      <figure class="hero-photo"><img src="{{ "images/photos/consulting-session.webp" | relURL }}" alt="" width="895" height="1147" fetchpriority="high"></figure>
       <div class="float-card fc1"><span class="stars">{{ range seq 5 }}{{ partial "icon.html" "star" }}{{ end }}</span><strong>{{ $p.achievements.efqm_title }}</strong></div>
       <div class="float-card fc2"><strong>ISO 42001</strong><span>{{ (index $p.achievements.firsts 4).label }}</span></div>
       <div class="float-card fc3"><span class="motto">{{ $p.brand.motto }}</span></div>
@@ -36,6 +36,7 @@
     <div class="reveal">
       <span class="eyebrow">{{ $p.about.eyebrow }}</span>
       <h2>{{ $p.about.title }}</h2>
+      <figure class="photo-card"><img src="{{ "images/photos/team-collaboration.webp" | relURL }}" alt="{{ i18n "photo_team_alt" }}" width="1342" height="897" loading="lazy"></figure>
     </div>
     <div class="reveal" style="--d:100ms">
       <p class="lead-dark">{{ $p.about.lead }}</p>
