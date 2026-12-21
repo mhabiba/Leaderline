@@ -329,9 +329,9 @@ photos:
     pos: "62% 40%"
     hint: "Portrait photo: a Leaderline consultant with a client in a meeting"
   home_about:
-    src: "images/photos/osool-discussion.webp"
-    alt: "A discussion with a participant during a workshop"
-    pos: "50% 40%"
+    src: "images/photos/leaderline-office.webp"
+    alt: "The Leaderline Management Consultancy office"
+    pos: "50% 30%"
     hint: "Landscape photo: the Leaderline team in a workshop"
   about_page:
     src: "images/photos/osool-training.webp"
@@ -343,8 +343,3 @@ photos:
     alt: "Muhannad leading a quality management system training"
     pos: "60% 35%"
     hint: "Landscape photo: the Leaderline office or team in Riyadh"
-  clients:
-    src: "images/photos/leaderline-office.webp"
-    alt: "The Leaderline Management Consultancy office"
-    pos: "75% 35%"
-    hint: ""

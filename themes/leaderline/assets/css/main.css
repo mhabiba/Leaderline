@@ -361,9 +361,6 @@ html[dir="rtl"] .contact-form input[dir="ltr"]{text-align:right}
 .section-head.center .eyebrow::after{content:"";width:28px;height:2px;background:var(--gold);border-radius:2px}
 .achv{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.07' stroke-width='1'%3E%3Crect x='22' y='22' width='20' height='20'/%3E%3Crect x='22' y='22' width='20' height='20' transform='rotate(45 32 32)'/%3E%3Cpath d='M0 0l7 7M64 0l-7 7M0 64l7-7M64 64l-7-7M32 0v4M32 64v-4M0 32h4M64 32h-4'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(160deg,var(--navy),#3a3a3d);background-size:64px 64px,auto}
 .cta-band::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.06' stroke-width='1'%3E%3Crect x='22' y='22' width='20' height='20'/%3E%3Crect x='22' y='22' width='20' height='20' transform='rotate(45 32 32)'/%3E%3Cpath d='M0 0l7 7M64 0l-7 7M0 64l7-7M64 64l-7-7M32 0v4M32 64v-4M0 32h4M64 32h-4'/%3E%3C/g%3E%3C/svg%3E") 0 0/64px 64px;pointer-events:none}
-.clients-intro{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(2rem,5vw,4.5rem);align-items:center;margin-bottom:clamp(2.5rem,2rem + 2vw,4rem)}
-.clients-intro .section-head{margin:0}
-.clients-intro .photo{margin:0;width:100%;max-width:380px;justify-self:end}
 @media (max-width:1080px){
   .svc-grid,.sub-grid{grid-template-columns:repeat(2,1fr)}
   .values-grid{grid-template-columns:repeat(2,1fr)}
@@ -389,8 +386,7 @@ html[dir="rtl"] .contact-form input[dir="ltr"]{text-align:right}
   .main-nav > ul > li > a{color:var(--ink)!important;font-size:1.15rem;padding:.8rem 1rem}
   .has-sub .sub{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;min-width:0;padding:0 .5rem .5rem}
   .nav-cta-mobile{display:inline-flex;margin-top:1.2rem}
-  .split,.contact-grid,.mv-grid,.clients-intro{grid-template-columns:1fr}
-  .clients-intro .photo{max-width:none;justify-self:stretch;aspect-ratio:16/10}
+  .split,.contact-grid,.mv-grid{grid-template-columns:1fr}
   .stats{grid-template-columns:repeat(2,1fr)}
   .stat:nth-child(2){border-inline-end:0}
   .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
