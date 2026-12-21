@@ -339,7 +339,7 @@ photos:
     pos: "45% 40%"
     hint: "Landscape photo: a training or assessment session with a client"
   contact:
-    src: "images/photos/qms-training.webp"
-    alt: "Muhannad leading a quality management system training"
-    pos: "60% 35%"
+    src: "images/photos/leaderline-office.webp"
+    alt: "The Leaderline Management Consultancy office"
+    pos: "60% 32%"
     hint: "Landscape photo: the Leaderline office or team in Riyadh"
