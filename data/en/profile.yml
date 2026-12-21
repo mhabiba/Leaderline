@@ -312,6 +312,10 @@ contact:
   web: "leaderline.com.sa"
   linkedin: "https://sa.linkedin.com/company/leaderline-lmc/"
   linkedin_label: "leaderline-lmc"
+  ciq:
+    eyebrow: "Client questionnaire"
+    title: "Client Information Questionnaire"
+    lead: "Tell us about your organization and its needs so our team can understand them and suggest the right service."
   form:
     title: "Send us a message"
     name: "Name"

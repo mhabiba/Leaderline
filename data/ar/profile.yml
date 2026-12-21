@@ -312,6 +312,10 @@ contact:
   web: "leaderline.com.sa"
   linkedin: "https://sa.linkedin.com/company/leaderline-lmc/"
   linkedin_label: "leaderline-lmc"
+  ciq:
+    eyebrow: "استبيان العملاء"
+    title: "استبيان معلومات العميل"
+    lead: "شاركونا معلومات مؤسستكم واحتياجاتها، ليتمكن فريقنا من فهمها واقتراح الخدمة الأنسب لكم."
   form:
     title: "أرسل رسالة"
     name: "الاسم"
