@@ -13,7 +13,7 @@
       <h1>{{ $s.title }}</h1>
       <p class="lead">{{ $s.intro }}</p>
     </div>
-    <div class="svc-hero-badge" aria-hidden="true"><span class="big-num">{{ $s.num }}</span><span class="svc-hero-icon">{{ partial "icon.html" $s.icon }}</span></div>
+    <figure class="svc-hero-art"><img src="{{ printf "images/services/%s/%s.webp" $.Site.Language.Lang $key | relURL }}" alt="{{ $s.title }}" width="1620" height="1080" fetchpriority="high"></figure>
   </div>
 </section>
 

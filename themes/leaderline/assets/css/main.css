@@ -239,7 +239,10 @@ html[dir="rtl"] .marquee-track{animation-name:scroll-rtl}
 .page-hero .lead{font-size:1.2rem;color:rgba(255,255,255,.75);max-width:60ch;margin:0}
 .crumbs{display:flex;gap:.5rem;font-size:.9rem;color:rgba(255,255,255,.6);margin-bottom:1.2rem}
 .crumbs a:hover{color:var(--gold)}
-.svc-hero-inner{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center}
+.svc-hero-inner{display:grid;grid-template-columns:1fr minmax(0,500px);gap:clamp(2rem,4vw,3.5rem);align-items:center}
+.svc-hero-art{margin:0;position:relative}
+.svc-hero-art img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow-lg)}
+.svc-hero-art::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid rgba(29,137,202,.45);border-radius:20px;z-index:-1}
 .svc-hero-badge{position:relative;width:220px;height:220px;display:grid;place-items:center;border:2px solid rgba(255,255,255,.2);border-radius:8px}
 .svc-hero-badge::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid rgba(29,137,202,.45);border-radius:8px}
 .big-num{position:absolute;font-size:7rem;font-weight:800;color:rgba(255,255,255,.08);line-height:1}
@@ -391,7 +394,7 @@ html[dir="rtl"] .contact-form input[dir="ltr"]{text-align:right}
   .stat:nth-child(2){border-inline-end:0}
   .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
   .svc-hero-inner{grid-template-columns:1fr}
-  .svc-hero-badge{display:none}
+  .svc-hero-art{max-width:560px}
   .cta-inner{flex-direction:column;align-items:flex-start}
   .commit-grid{grid-template-columns:1fr}
   .other-svc{grid-template-columns:1fr}

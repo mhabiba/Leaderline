@@ -329,9 +329,9 @@ photos:
     pos: "62% 40%"
     hint: "صورة عمودية: مستشار من ليدرلاين مع عميل في اجتماع عمل"
   home_about:
-    src: "images/photos/osool-training.webp"
-    alt: "ورشة عمل تدريبية عن التدقيق"
-    pos: "45% 40%"
+    src: "images/photos/qms-training.webp"
+    alt: "مهند يقدّم تدريباً على نظام إدارة الجودة"
+    pos: "62% 35%"
     hint: "صورة أفقية: فريق ليدرلاين خلال ورشة عمل"
   about_page:
     src: "images/photos/osool-training.webp"

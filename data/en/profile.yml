@@ -329,9 +329,9 @@ photos:
     pos: "62% 40%"
     hint: "Portrait photo: a Leaderline consultant with a client in a meeting"
   home_about:
-    src: "images/photos/osool-training.webp"
-    alt: "An audit training workshop"
-    pos: "45% 40%"
+    src: "images/photos/qms-training.webp"
+    alt: "Muhannad leading a quality management system training"
+    pos: "62% 35%"
     hint: "Landscape photo: the Leaderline team in a workshop"
   about_page:
     src: "images/photos/osool-training.webp"

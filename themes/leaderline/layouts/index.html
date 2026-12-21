@@ -22,7 +22,7 @@
     <div class="hero-art reveal" style="--d:200ms" aria-hidden="true">
       <div class="frame f1"></div>
       <div class="frame f2"></div>
-      {{ partial "photo.html" (dict "ph" $p.photos.hero "class" "hero-photo" "ratio" "4/5" "eager" true) }}
+      <div class="hero-logo">{{ partial "logo.html" . }}</div>
       <div class="float-card fc1"><span class="stars">{{ range seq 5 }}{{ partial "icon.html" "star" }}{{ end }}</span><strong>{{ $p.achievements.efqm_title }}</strong></div>
       <div class="float-card fc2"><strong>ISO 42001</strong><span>{{ (index $p.achievements.firsts 4).label }}</span></div>
       <div class="float-card fc3"><span class="motto">{{ $p.brand.motto }}</span></div>
@@ -36,7 +36,7 @@
     <div class="reveal">
       <span class="eyebrow">{{ $p.about.eyebrow }}</span>
       <h2>{{ $p.about.title }}</h2>
-      {{ partial "photo.html" (dict "ph" $p.photos.home_about "ratio" "16/9") }}
+      {{ partial "photo.html" (dict "ph" $p.photos.home_about "ratio" "1/1") }}
     </div>
     <div class="reveal" style="--d:100ms">
       <p class="lead-dark">{{ $p.about.lead }}</p>
