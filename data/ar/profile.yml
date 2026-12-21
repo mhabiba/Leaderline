@@ -334,12 +334,17 @@ photos:
     pos: "50% 40%"
     hint: "صورة أفقية: فريق ليدرلاين خلال ورشة عمل"
   about_page:
-    src: "images/photos/workshop-presenting.webp"
-    alt: "مهند يقدّم ورشة عمل تدريبية"
-    pos: "38% 45%"
+    src: "images/photos/osool-training.webp"
+    alt: "ورشة عمل تدريبية عن التدقيق"
+    pos: "45% 40%"
     hint: "صورة أفقية: جلسة تدريب أو تقييم مع أحد العملاء"
   contact:
-    src: "images/photos/workshop-explaining.webp"
-    alt: "مهند يشرح خطوات حل المشكلات خلال ورشة عمل"
-    pos: "35% 40%"
+    src: "images/photos/qms-training.webp"
+    alt: "مهند يقدّم تدريباً على نظام إدارة الجودة"
+    pos: "60% 35%"
     hint: "صورة أفقية: مكتب ليدرلاين أو الفريق في الرياض"
+  clients:
+    src: "images/photos/leaderline-office.webp"
+    alt: "مكتب ليدرلاين للاستشارات الإدارية"
+    pos: "75% 35%"
+    hint: ""

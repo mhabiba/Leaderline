@@ -3,9 +3,12 @@
 {{- $mode := .mode -}}
 <section class="section clients" id="clients">
   <div class="container">
-    <div class="section-head center reveal">
-      <span class="eyebrow">{{ $p.clients.eyebrow }}</span>
-      <h2>{{ $p.clients.gov_title }}</h2>
+    <div class="clients-intro">
+      <div class="section-head reveal">
+        <span class="eyebrow">{{ $p.clients.eyebrow }}</span>
+        <h2>{{ $p.clients.gov_title }}</h2>
+      </div>
+      {{ with $p.photos.clients }}{{ partial "photo.html" (dict "ph" . "ratio" "4/5" "class" "reveal") }}{{ end }}
     </div>
   </div>
   {{- range $grp := slice "gov" "pvt" }}

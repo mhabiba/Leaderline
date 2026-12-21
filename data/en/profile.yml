@@ -334,12 +334,17 @@ photos:
     pos: "50% 40%"
     hint: "Landscape photo: the Leaderline team in a workshop"
   about_page:
-    src: "images/photos/workshop-presenting.webp"
-    alt: "Muhannad leading a training workshop"
-    pos: "38% 45%"
+    src: "images/photos/osool-training.webp"
+    alt: "An audit training workshop"
+    pos: "45% 40%"
     hint: "Landscape photo: a training or assessment session with a client"
   contact:
-    src: "images/photos/workshop-explaining.webp"
-    alt: "Muhannad explaining a problem-solving process in a workshop"
-    pos: "35% 40%"
+    src: "images/photos/qms-training.webp"
+    alt: "Muhannad leading a quality management system training"
+    pos: "60% 35%"
     hint: "Landscape photo: the Leaderline office or team in Riyadh"
+  clients:
+    src: "images/photos/leaderline-office.webp"
+    alt: "The Leaderline Management Consultancy office"
+    pos: "75% 35%"
+    hint: ""
