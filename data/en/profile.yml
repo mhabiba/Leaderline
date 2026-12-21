@@ -324,14 +324,14 @@ contact:
 # Photo slots: put the file in static/images/photos/ and set src, e.g. src: "images/photos/hero.jpg". Empty src shows a placeholder.
 photos:
   hero:
-    src: "images/photos/hero-consultants.webp"
-    alt: "Two consultants in a business meeting"
-    pos: "50% 40%"
+    src: "images/photos/osool-training.webp"
+    alt: "A trainer leading an audit workshop"
+    pos: "42% 40%"
     hint: "Portrait photo: a Leaderline consultant with a client in a meeting"
   home_about:
-    src: "images/photos/team-meeting.webp"
-    alt: "A team reviewing a work plan in a meeting"
-    pos: "50% 45%"
+    src: "images/photos/osool-discussion.webp"
+    alt: "A discussion with a participant during a workshop"
+    pos: "50% 40%"
     hint: "Landscape photo: the Leaderline team in a workshop"
   about_page:
     src: "images/photos/workshop-presenting.webp"
