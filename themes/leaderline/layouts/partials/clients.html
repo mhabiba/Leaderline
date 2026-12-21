@@ -14,13 +14,11 @@
   {{- if eq $mode "grid" }}
   <div class="container">
     <h3 class="logo-group-title reveal">{{ $label }}</h3>
-    {{- if eq $grp "pvt" }}<p class="logo-group-sub reveal">{{ $p.clients.pvt_title }}</p>{{ end }}
     <ul class="logo-grid reveal">
       {{- range seq $n }}<li><img src="{{ printf "images/clients/%s/%02d.webp" $grp . | relURL }}" alt="" loading="lazy" decoding="async"></li>{{ end }}
     </ul>
   </div>
   {{- else }}
-  {{- if eq $grp "pvt" }}<div class="container"><p class="logo-group-sub reveal">{{ $p.clients.pvt_title }}</p></div>{{ end }}
   <div class="marquee{{ if eq $grp "pvt" }} reverse{{ end }}" aria-label="{{ $label }}">
     <div class="marquee-track">
       {{- range $k := slice 1 2 }}

@@ -324,12 +324,14 @@ contact:
 # Photo slots: put the file in static/images/photos/ and set src, e.g. src: "images/photos/hero.jpg". Empty src shows a placeholder.
 photos:
   hero:
-    src: ""
-    alt: ""
+    src: "images/photos/hero-consultants.webp"
+    alt: "مستشاران خلال اجتماع عمل"
+    pos: "50% 40%"
     hint: "صورة عمودية: مستشار من ليدرلاين مع عميل في اجتماع عمل"
   home_about:
-    src: ""
-    alt: ""
+    src: "images/photos/team-meeting.webp"
+    alt: "فريق عمل خلال اجتماع لمراجعة خطة العمل"
+    pos: "50% 45%"
     hint: "صورة أفقية: فريق ليدرلاين خلال ورشة عمل"
   about_page:
     src: ""
