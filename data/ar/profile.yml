@@ -19,7 +19,7 @@ hero:
 stats:
   - value: "2015"
     label: "سنة التأسيس"
-  - value: "10"
+  - value: "12"
     prefix: "+"
     label: "سنوات من الخبرة الاستشارية"
   - value: "5"
@@ -292,7 +292,7 @@ commitment:
 
 clients:
   eyebrow: "عملاؤنا"
-  gov_title: "نفخر بثقة الجهات الحكومية وشبه الحكومية الرائدة في المملكة"
+  gov_title: "نفتخر بعملائنا من الجهات الرائدة في المملكة، في القطاعين الحكومي والخاص"
   pvt_title: "شركاء نجاح من كبرى شركات ومؤسسات القطاع الخاص"
   gov_label: "الجهات الحكومية وشبه الحكومية"
   pvt_label: "القطاع الخاص"
@@ -305,9 +305,7 @@ cta:
 contact:
   eyebrow: "تواصل معنا"
   title: "لنصنع التميّز معاً"
-  lead: "يسعدنا الحديث معكم عن احتياجات مؤسستكم. راسلونا أو اتصلوا بنا مباشرة."
-  phone: "+966 53 620 3055"
-  phone_link: "+966536203055"
+  lead: "يسعدنا الحديث معكم عن احتياجات مؤسستكم. راسلونا عبر البريد الإلكتروني وسنعود إليكم سريعاً."
   email: "info@lmc.sa"
   address: "حي المصيف، الرياض"
   country: "المملكة العربية السعودية"
@@ -322,3 +320,22 @@ contact:
     phone: "رقم الجوال"
     message: "الرسالة"
     submit: "إرسال"
+
+# Photo slots: put the file in static/images/photos/ and set src, e.g. src: "images/photos/hero.jpg". Empty src shows a placeholder.
+photos:
+  hero:
+    src: ""
+    alt: ""
+    hint: "صورة عمودية: مستشار من ليدرلاين مع عميل في اجتماع عمل"
+  home_about:
+    src: ""
+    alt: ""
+    hint: "صورة أفقية: فريق ليدرلاين خلال ورشة عمل"
+  about_page:
+    src: ""
+    alt: ""
+    hint: "صورة أفقية: جلسة تدريب أو تقييم مع أحد العملاء"
+  contact:
+    src: ""
+    alt: ""
+    hint: "صورة أفقية: مكتب ليدرلاين أو الفريق في الرياض"

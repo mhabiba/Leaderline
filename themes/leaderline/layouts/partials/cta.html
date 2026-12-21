@@ -6,7 +6,7 @@
     </div>
     <div class="cta-actions">
       <a class="btn btn-gold btn-lg" href="{{ "contact/" | relLangURL }}">{{ .cta.button }} {{ partial "icon.html" "arrow" }}</a>
-      <a class="cta-phone" href="tel:{{ .contact.phone_link }}" dir="ltr">{{ partial "icon.html" "phone" }} {{ .contact.phone }}</a>
+      <a class="cta-phone" href="mailto:{{ .contact.email }}" dir="ltr">{{ partial "icon.html" "mail" }} {{ .contact.email }}</a>
     </div>
   </div>
 </section>

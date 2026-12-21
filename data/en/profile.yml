@@ -19,7 +19,7 @@ hero:
 stats:
   - value: "2015"
     label: "Year founded"
-  - value: "10"
+  - value: "12"
     prefix: "+"
     label: "Years of consulting experience"
   - value: "5"
@@ -292,7 +292,7 @@ commitment:
 
 clients:
   eyebrow: "Our clients"
-  gov_title: "Proud to be trusted by the Kingdom's leading government and semi-government entities"
+  gov_title: "Proud to serve leading organizations across the Kingdom, in both the government and private sectors"
   pvt_title: "Success partners from leading private-sector companies and institutions"
   gov_label: "Government & semi-government"
   pvt_label: "Private sector"
@@ -305,9 +305,7 @@ cta:
 contact:
   eyebrow: "Contact us"
   title: "Let's build excellence together"
-  lead: "We'd be glad to hear about your organization's needs. Write to us or call us directly."
-  phone: "+966 53 620 3055"
-  phone_link: "+966536203055"
+  lead: "We'd be glad to hear about your organization's needs. Email us and we will get back to you shortly."
   email: "info@lmc.sa"
   address: "Al Masif District, Riyadh"
   country: "Kingdom of Saudi Arabia"
@@ -322,3 +320,22 @@ contact:
     phone: "Mobile number"
     message: "Message"
     submit: "Send"
+
+# Photo slots: put the file in static/images/photos/ and set src, e.g. src: "images/photos/hero.jpg". Empty src shows a placeholder.
+photos:
+  hero:
+    src: ""
+    alt: ""
+    hint: "Portrait photo: a Leaderline consultant with a client in a meeting"
+  home_about:
+    src: ""
+    alt: ""
+    hint: "Landscape photo: the Leaderline team in a workshop"
+  about_page:
+    src: ""
+    alt: ""
+    hint: "Landscape photo: a training or assessment session with a client"
+  contact:
+    src: ""
+    alt: ""
+    hint: "Landscape photo: the Leaderline office or team in Riyadh"

@@ -6,7 +6,7 @@
 <title>{{ if .IsHome }}{{ $p.brand.full }} | {{ $p.brand.motto }}{{ else }}{{ .Title }} | {{ $p.brand.full }}{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ $p.brand.description }}{{ end }}">
 <meta name="author" content="{{ .Site.Params.author }}">
-<meta name="theme-color" content="#0F2537">
+<meta name="theme-color" content="#303032">
 <link rel="canonical" href="{{ .Permalink }}">
 {{- range .AllTranslations }}
 <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
@@ -23,7 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":{{ $p.brand.full }},"url":{{ .Site.BaseURL }},"email":"info@lmc.sa","telephone":"+966536203055","foundingDate":"2015","address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"sameAs":["https://sa.linkedin.com/company/leaderline-lmc/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":{{ $p.brand.full }},"url":{{ .Site.BaseURL }},"email":"info@lmc.sa","foundingDate":"2015","address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"sameAs":["https://sa.linkedin.com/company/leaderline-lmc/"]}</script>
 {{- with .Site.Params.google_analytics_id }}{{ if hugo.IsProduction }}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','{{ . }}');</script>

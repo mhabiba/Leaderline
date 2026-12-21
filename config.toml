@@ -22,7 +22,6 @@ author = "Leaderline Management Consultancy"
 logo = "images/logo.svg"
 favicon = "images/favicon.png"
 mail = "info@lmc.sa"
-mobile = "966536203055"
 # contact form endpoint (unchanged from the previous site)
 contact_form_action = "https://getform.io/f/c57dc65e-7dfc-4563-a3e2-72190a039d27"
 # Google Analytics (unchanged)

@@ -1,0 +1,8 @@
+{{- /* Photo slot. Set src in data/<lang>/profile.yml (photos.*) to show a real photo; empty src shows a placeholder. */ -}}
+{{- $ph := .ph -}}
+{{- $cls := .class | default "" -}}
+{{- if $ph.src }}
+<figure class="photo {{ $cls }}" style="--ratio:{{ .ratio | default "3/2" | safeCSS }};--pos:{{ $ph.pos | default "50% 30%" | safeCSS }}"><img src="{{ $ph.src | relURL }}" alt="{{ $ph.alt }}" {{ if .eager }}fetchpriority="high"{{ else }}loading="lazy"{{ end }}></figure>
+{{- else }}
+<figure class="photo photo-ph {{ $cls }}" style="--ratio:{{ .ratio | default "3/2" | safeCSS }}" aria-hidden="true"><div class="ph-inner"><span class="ph-icon">{{ partial "icon.html" "camera" }}</span><span class="ph-hint">{{ $ph.hint }}</span></div></figure>
+{{- end }}

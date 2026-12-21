@@ -6,8 +6,8 @@
 <section class="section">
   <div class="container contact-grid">
     <div class="contact-cards">
-      <a class="c-card reveal" href="tel:{{ $c.phone_link }}"><span class="c-icon">{{ partial "icon.html" "phone" }}</span><span><small>{{ i18n "phone" }}</small><strong dir="ltr">{{ $c.phone }}</strong></span></a>
-      <a class="c-card reveal" style="--d:80ms" href="mailto:{{ $c.email }}"><span class="c-icon">{{ partial "icon.html" "mail" }}</span><span><small>{{ i18n "email" }}</small><strong>{{ $c.email }}</strong></span></a>
+      {{ partial "photo.html" (dict "ph" $p.photos.contact "ratio" "16/10" "class" "reveal") }}
+      <a class="c-card reveal" href="mailto:{{ $c.email }}"><span class="c-icon">{{ partial "icon.html" "mail" }}</span><span><small>{{ i18n "email" }}</small><strong>{{ $c.email }}</strong></span></a>
       <div class="c-card reveal" style="--d:160ms"><span class="c-icon">{{ partial "icon.html" "pin" }}</span><span><small>{{ i18n "address" }}</small><strong>{{ $c.address }}</strong><em>{{ $c.country }}</em></span></div>
       <a class="c-card reveal" style="--d:240ms" href="{{ $c.linkedin }}" target="_blank" rel="noopener"><span class="c-icon">{{ partial "icon.html" "linkedin" }}</span><span><small>LinkedIn</small><strong>{{ $c.linkedin_label }}</strong></span></a>
       <p class="motto-line reveal">{{ $p.brand.motto }}</p>

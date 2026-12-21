@@ -26,7 +26,6 @@
     <div>
       <h3 class="footer-h">{{ i18n "contact" }}</h3>
       <ul class="footer-contact">
-        <li>{{ partial "icon.html" "phone" }}<a href="tel:{{ $c.phone_link }}" dir="ltr">{{ $c.phone }}</a></li>
         <li>{{ partial "icon.html" "mail" }}<a href="mailto:{{ $c.email }}">{{ $c.email }}</a></li>
         <li>{{ partial "icon.html" "pin" }}<span>{{ $c.address }}<br>{{ $c.country }}</span></li>
         <li>{{ partial "icon.html" "linkedin" }}<a href="{{ $c.linkedin }}" target="_blank" rel="noopener">LinkedIn · {{ $c.linkedin_label }}</a></li>
