@@ -386,6 +386,7 @@ html[dir="rtl"] .contact-form input[dir="ltr"]{text-align:right}
   .nav-open .nav-toggle .i-open{display:none}
   .nav-open .nav-toggle .i-close{display:block}
   .nav-open .site-header,.nav-open .site-header.is-home{background:#fff}
+  .nav-open .site-header{backdrop-filter:none;-webkit-backdrop-filter:none}
   .nav-open .site-header .brand,.nav-open .site-header .lang-switch,.nav-open .site-header .nav-toggle{color:var(--navy)!important}
   .main-nav > ul{flex-direction:column;gap:.25rem}
   .main-nav > ul > li > a{color:var(--ink)!important;font-size:1.15rem;padding:.8rem 1rem}
