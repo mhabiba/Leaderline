@@ -23,7 +23,7 @@ stats:
     prefix: "+"
     label: "Years of consulting experience"
   - value: "5"
-    label: "Integrated service lines"
+    label: "Integrated service tracks"
   - value: "20"
     prefix: "+"
     label: "International frameworks & standards we apply"
@@ -76,9 +76,9 @@ values:
 
 services:
   eyebrow: "Our services"
-  title: "Five integrated service lines covering the institutional transformation journey"
+  title: "Five integrated service tracks covering the institutional transformation journey"
   lead: "From strategy to execution and digitalization"
-  page_lead: "Five integrated service lines covering the transformation journey, from strategy to execution and digitalization"
+  page_lead: "Five integrated service tracks covering the transformation journey, from strategy to execution and digitalization"
   items:
     - key: strategy
       num: "01"
